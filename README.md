@@ -31,9 +31,7 @@ This file deliberately contains **no model responses, no gold answers, and no in
 
 ## Score
 
-```
-1,119 correct / 2,158 = 51.85%
-```
+**1,119 correct / 2,158 = 51.85%**
 
 **A note on the denominator.** 2,153 of the 2,158 text-only questions saved successfully; 5 hit deterministic content-filter refusal patterns and were not saved. Those 5 are scored as **incorrect** — they stay in the 2,158 denominator and contribute zero to the 1,119 numerator. This file therefore has 2,153 entries while the headline score uses the full 2,158 denominator. `verify.py` prints both.
 
@@ -48,3 +46,7 @@ Prints the count on both denominators, the per-domain breakdown, and the confide
 ## Other runs
 
 Scrubbed files for the calibration and holdout sample runs referenced in the methodology paper are being added here as well.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Free to use for verification, research, or any other purpose.
